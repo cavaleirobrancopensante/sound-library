@@ -1,6 +1,6 @@
 # Sound library
 
-Giulliano's (Salgarellius') sounds and real instrument recordings, gathered while making Triumviwar, kept here for any
+Salgarellius's sounds and real instrument recordings, gathered while making Triumviwar, kept here for any
 future game. Every file was supplied by him; this repository only sorts them.
 
 ## Licences (read before using a file in a game you sell)
